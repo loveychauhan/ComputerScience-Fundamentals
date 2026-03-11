@@ -1,0 +1,9 @@
+{
+  "name": "timer",
+  "bin": "script.js",
+  "scripts": {"build":"pkg -t node16-win-x64 ."},
+
+  "dependencies": {
+    "pkg": "^5.8.1"
+  }
+}
